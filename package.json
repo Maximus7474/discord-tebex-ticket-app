@@ -22,12 +22,14 @@
   "author": "Maximus7474",
   "license": "MIT",
   "dependencies": {
+    "better-sqlite3": "^12.2.0",
     "colors": "^1.4.0",
     "discord.js": "^14.20.0",
     "dotenv": "^16.5.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.29.0",
+    "@types/better-sqlite3": "^7.6.13",
     "@types/node": "^22.15.32",
     "eslint": "^9.29.0",
     "nodemon": "^3.1.10",
